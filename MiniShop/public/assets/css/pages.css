@@ -1,0 +1,27 @@
+[hidden] { display: none !important; }
+body { background: #f5f7fb; }
+.wrap { max-width: 1140px; margin: 0 auto; padding: 36px 20px 64px; }
+.head h1 { font-size: 1.75rem; color: var(--navy); }
+.head p { color: #667085; margin-bottom: 24px; }
+.card { background: #fff; border: 1px solid #e6e9f0; border-radius: 12px; padding: 24px; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
+.field { display: block; font-size: .9rem; font-weight: 600; color: var(--navy); margin-bottom: 14px; }
+.field input, .field select { display: block; width: 100%; margin-top: 6px; padding: 11px 12px; border: 1px solid #d0d5dd; border-radius: 8px; font: inherit; font-weight: 400; background: #fff; }
+.wide { width: 100%; margin-top: 8px; border-radius: 8px; }
+#message { margin-bottom: 16px; font-weight: 600; color: var(--primary); }
+#message:empty { display: none; }
+.split { display: grid; grid-template-columns: 320px 1fr; gap: 28px; align-items: start; }
+#status { display: inline-block; margin: 6px 0 20px; padding: 4px 12px; border-radius: 999px; background: #eef4ff; color: var(--primary); font-size: .85rem; font-weight: 600; }
+#offers { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); margin-top: 16px; }
+.auth { display: grid; grid-template-columns: 1fr 1fr; max-width: 920px; margin: 0 auto; padding: 0; overflow: hidden; }
+.auth aside { background: var(--navy); color: #fff; padding: 48px 36px; display: flex; flex-direction: column; justify-content: center; }
+.auth aside p { opacity: .8; margin-top: 12px; }
+.auth form { padding: 32px; }
+.narrow { max-width: 380px; margin: 0 auto; }
+.table { padding: 0; overflow-x: auto; margin-bottom: 32px; }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #eef0f4; }
+th { background: #f9fafb; color: #667085; font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; }
+td input { width: 80px; padding: 7px; border: 1px solid #d0d5dd; border-radius: 6px; }
+td .btn { padding: 7px 16px; border-radius: 6px; }
+h2 { color: var(--navy); font-size: 1.15rem; margin-bottom: 12px; }
+@media (max-width: 760px) { .split, .auth { grid-template-columns: 1fr; } }
